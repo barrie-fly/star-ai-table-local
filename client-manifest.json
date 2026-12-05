@@ -1,14 +1,14 @@
 {
-    "version":  "2.2.17",
-    "releasedAt":  "2026-12-02",
+    "version":  "2.2.18",
+    "releasedAt":  "2026-12-03",
     "channel":  "stable",
     "platforms":  {
                       "win-x64":  {
-                                      "name":  "star-ai-table-client-2.2.17-win-x64.zip",
-                                      "size":  168320513,
-                                      "sha256":  "459bad7e21db4222141e306e76b2b25733ec2ceeda8ad77e2cadf5f4568c861b",
-                                      "url":  "https://github.com/Barrie-fly/star-ai-table-local/releases/download/v2.2.17/star-ai-table-client-2.2.17-win-x64.zip"
+                                      "name":  "star-ai-table-client-2.2.18-win-x64.zip",
+                                      "size":  168343140,
+                                      "sha256":  "1a78c877ccd27135f38c30ab31fe2dc602b2c6a820b75b5fb68147bab08d4422",
+                                      "url":  "https://github.com/Barrie-fly/star-ai-table-local/releases/download/v2.2.18/star-ai-table-client-2.2.18-win-x64.zip"
                                   }
                   },
-    "notes":  "starAItable 2.2.17 客户端更新包（Windows 桌面端，自替换安装）。"
+    "notes":  "starAItable 2.2.18 客户端更新包（Windows 桌面端，自替换安装）。"
 }
