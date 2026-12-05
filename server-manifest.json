@@ -1,0 +1,32 @@
+{
+  "version": "2.2.19",
+  "releasedAt": "2026-12-05",
+  "channel": "stable",
+  "platforms": {
+    "win-x64": {
+      "name": "star-ai-server-2.2.19-win-x64.zip",
+      "size": 136843449,
+      "sha256": "a222734cb31517d87219dc0eb61d206eba7edf80fd24a08dc1c5992c991f37ec",
+      "url": "https://github.com/Barrie-fly/star-ai-table-local/releases/download/v2.2.19/star-ai-server-2.2.19-win-x64.zip"
+    },
+    "linux-x64": {
+      "name": "star-ai-table-2.2.19-linux-x64.tar.gz",
+      "size": 160511339,
+      "sha256": "87aba75f541431efe0064cfb387006ed371d0e88a47c3294b5a8003c970af9bb",
+      "url": "https://github.com/barrie-fly/star-ai-table/releases/download/v2.2.19/star-ai-table-2.2.19-linux-x64.tar.gz"
+    },
+    "osx-x64": {
+      "name": "star-ai-table-2.2.19-osx-x64.tar.gz",
+      "size": 178052682,
+      "sha256": "3cfa33e02b6a35728c82c80583db108965289f4bf37370851cfb382c4d72e77c",
+      "url": "https://github.com/barrie-fly/star-ai-table/releases/download/v2.2.19/star-ai-table-2.2.19-osx-x64.tar.gz"
+    },
+    "osx-arm64": {
+      "name": "star-ai-table-2.2.19-osx-arm64.tar.gz",
+      "size": 172412786,
+      "sha256": "eb9c18b94da98743ff9418da32c3ac3352f1008dd08ecb19c5acfd9444be41ad",
+      "url": "https://github.com/barrie-fly/star-ai-table/releases/download/v2.2.19/star-ai-table-2.2.19-osx-arm64.tar.gz"
+    }
+  },
+  "notes": ""
+}

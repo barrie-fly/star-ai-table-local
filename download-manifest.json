@@ -1,16 +1,16 @@
 {
-  "version": "2.2.18",
+  "version": "2.2.19",
   "releasedAt": "2026-12-05",
-  "notes": "starAItable 2.2.18 自包含分发包（.NET 10，无需运行时），内含 LocalServe.Api + LocalServe.Cli + AgentCluster.Node + AgentCluster.ControlPlane + AiService.Api + AiService.Cli + LocalServe.Editor；断点续传 + SHA-256 完整性校验。",
+  "notes": "starAItable 2.2.19 自包含分发包（.NET 10，无需运行时），内含 LocalServe.Api + LocalServe.Cli + AgentCluster.Node + AgentCluster.ControlPlane + AiService.Api + AiService.Cli + LocalServe.Editor；断点续传 + SHA-256 完整性校验。",
   "files": [
     {
       "os": "win",
       "osLabel": "Windows",
       "kind": "自包含分发包 (zip, x64)",
-      "name": "star-ai-table-2.2.18-win-x64.zip",
-      "size": 458829583,
-      "sha256": "2619a474113b19de98262adc92592281f1b87b280aa579654873417a2079b3a9",
-      "url": "https://github.com/Barrie-fly/star-ai-table-local/releases/download/v2.2.18/star-ai-table-2.2.18-win-x64.zip",
+      "name": "star-ai-table-2.2.19-win-x64.zip",
+      "size": 459313710,
+      "sha256": "5f1048700fc1033fdd617749e53c1885b6cdd50554f350cd52c6f77f1d7379f1",
+      "url": "https://github.com/Barrie-fly/star-ai-table-local/releases/download/v2.2.19/star-ai-table-2.2.19-win-x64.zip",
       "recommended": true
     }
   ]
